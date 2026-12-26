@@ -1,29 +1,31 @@
+SQL Challenge 07 – Advanced JOINs
 
--- SQL Challenge 07: Advanced JOINs
--- Topics: RIGHT JOIN, FULL OUTER JOIN, SELF JOIN
+Topics Covered
 
--- Task 1: RIGHT JOIN
-SELECT
-    employee_demo.name,
-    department_demo.department,
-    department_demo.location
-FROM employee_demo
-RIGHT JOIN department_demo
-ON employee_demo.department = department_demo.department;
+- RIGHT JOIN
+- FULL OUTER JOIN
+- SELF JOIN
+- Table aliases
+- Employee-manager relationships
+- Handling NULL values in JOIN results
 
--- Task 2: FULL OUTER JOIN
-SELECT
-    employee_demo.name,
-    employee_demo.department,
-    department_demo.location
-FROM employee_demo
-FULL OUTER JOIN department_demo
-ON employee_demo.department = department_demo.department;
+What I Learned
 
--- Task 3: SELF JOIN
-SELECT
-    employee.name AS employee_name,
-    manager.name AS manager_name
-FROM staff_hierarchy AS employee
-LEFT JOIN staff_hierarchy AS manager
-ON employee.manager_id = manager.id;
+1. RIGHT JOIN returns all records from the right table.
+2. FULL OUTER JOIN returns matching and non-matching records from both tables.
+3. SELF JOIN joins a table with itself using aliases.
+4. JOINs help retrieve related information from multiple tables.
+
+Practice Database
+
+- "employee_demo"
+- "department_demo"
+- "staff_hierarchy"
+
+Result
+
+- All three JOIN exercises completed.
+- Concept test: 5/5
+- Challenge score: 25/25
+
+Status: Completed
